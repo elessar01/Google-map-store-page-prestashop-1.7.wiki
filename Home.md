@@ -1,6 +1,6 @@
 Welcome !
 
-Some improvements for Google-map-store-page-prestashop-1.7
+Some improvements in-progress for Google-map-store-page-prestashop-1.7
 
 Backoffice :
 * auto-center map on default latitude and default longitude on opening
